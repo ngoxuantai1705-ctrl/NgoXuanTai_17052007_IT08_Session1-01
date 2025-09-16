@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Trang-1" id="7A63ozgDVUR1EvwdXmm8">
+    <mxGraphModel dx="1668" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-1" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;BẮT ĐẦU&lt;/span&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="30" width="270" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-3" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430" y="160" as="sourcePoint" />
+            <mxPoint x="430" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-4" value="NHẬP ĐIỂM (INPUT)&lt;div&gt;THIẾT BỊ: PHÍM, CHUỘT&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fontSize=14;spacing=5;direction=west;" vertex="1" parent="1">
+          <mxGeometry x="310" y="220" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-5" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="434.71" y="310" as="sourcePoint" />
+            <mxPoint x="434.71" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-6" value="XỬ LÍ ĐIỂM (PROCESS)&lt;div&gt;TÌM ĐIỂM, XẾP LOẠI,STT&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="360" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-8" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="440" as="sourcePoint" />
+            <mxPoint x="440" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-9" value="ĐIỂM CÓ ĐẠT YÊU CẦU?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="500" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-10" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="540" as="sourcePoint" />
+            <mxPoint x="200" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-11" value="XUẤT HIỆN KẾT QUẢ: BẢNG ĐIỂM, HỌC LỰC&lt;div&gt;(OUTPUT)&lt;/div&gt;&lt;div&gt;ĐẦU RA: MÀN HÌNH&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="640" width="310" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-13" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="530" y="540" as="sourcePoint" />
+            <mxPoint x="730" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-14" value="XUẤT KẾT QUẢ: CẢNH BÁO, CẦN CẢI THIỆN&lt;div&gt;ĐẦU RA: MÀN HÌNH&lt;br&gt;&lt;div&gt;&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="640" width="340" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-16" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="310" y="740" as="sourcePoint" />
+            <mxPoint x="440" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-18" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="600" y="740" as="sourcePoint" />
+            <mxPoint x="480" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-20" value="LƯU TRỮ (STORAGE)&lt;div&gt;ĐIỂM VÀ THÔNG TIN CỦA SV&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="800" width="350" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-21" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="480" y="930" as="sourcePoint" />
+            <mxPoint x="480" y="1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wx2I6GjfnFMDV8O1A1nT-22" value="KẾT THÚC" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="1020" width="220" height="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
